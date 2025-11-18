@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hill Climbing Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Distance</span>
+                    <span class="stat-value" id="distance">0m</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Coins</span>
+                    <span class="stat-value" id="coins">0</span>
+                </div>
+                <div class="stat-item fuel-stat">
+                    <span class="stat-label">Fuel</span>
+                    <div class="fuel-bar">
+                        <div class="fuel-fill" id="fuel-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+        
+        <div class="game-controls">
+            <button class="control-btn" id="brakeBtn">
+                <span class="btn-label">BRAKE</span>
+                <span class="btn-key">←</span>
+            </button>
+            <button class="control-btn" id="gasBtn">
+                <span class="btn-label">GAS</span>
+                <span class="btn-key">→</span>
+            </button>
+        </div>
+        
+        <div class="game-over-screen" id="gameOverScreen">
+            <div class="game-over-content">
+                <h1 class="game-over-title">Game Over!</h1>
+                <div class="final-stats">
+                    <div class="final-stat">
+                        <span class="final-label">Distance</span>
+                        <span class="final-value" id="finalDistance">0m</span>
+                    </div>
+                    <div class="final-stat">
+                        <span class="final-label">Coins</span>
+                        <span class="final-value" id="finalCoins">0</span>
+                    </div>
+                </div>
+                <button class="restart-btn" id="restartBtn">Play Again</button>
+            </div>
+        </div>
+        
+        <div class="start-screen" id="startScreen">
+            <div class="start-content">
+                <h1 class="game-title">Hill Climbing</h1>
+                <p class="game-instructions">
+                    Use Arrow Keys or On-Screen Buttons<br>
+                    → Gas | ← Brake<br>
+                    Collect coins and fuel cans!
+                </p>
+                <button class="start-btn" id="startBtn">Start Game</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="particles.js"></script>
+    <script src="terrain.js"></script>
+    <script src="collectibles.js"></script>
+    <script src="vehicle.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
